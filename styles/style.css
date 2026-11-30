@@ -1,23 +1,26 @@
-.page {
-  margin: 0;
-  min-width: 1440px;
-  font-family: "Montserrat", Arial, sans-serif;
-  color: #1d1d1f;
-  background-color: #1d1d1f;
-}
-
 html {
   scroll-behavior: smooth;
+}
+
+.page {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: #202027;
+  background-color: #202027;
 }
 
 /* hero */
 .hero {
   box-sizing: border-box;
-  min-height: 704px;
-  padding: 192px 120px 120px;
-  /* shortcut: decorations (stars, rays) need images/hero-bg.png exported from Figma; gradient is the fallback */
-  background: url("../images/hero-bg.png") center / cover no-repeat,
-    linear-gradient(90deg, #e3fa9b 0%, #c8f24a 100%);
+  height: 800px;
+  padding: 186px 120px 0;
+  background:
+    url("../images/star-filled.svg") 63px 94px / 57px no-repeat,
+    url("../images/star-outline.svg") 156px 69px / 35px no-repeat,
+    url("../images/star-filled.svg") 948px 538px / 37px no-repeat,
+    url("../images/star-outline.svg") 1013px 568px / 83px no-repeat,
+    url("../images/hero-rays.svg") right top / 587px 798px no-repeat,
+    #e1ff8f;
 }
 
 .hero__title {
@@ -29,61 +32,64 @@ html {
 
 .hero__text {
   margin: 32px 0 0;
-  font-size: 18px;
+  font-size: 24px;
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 32px;
 }
 
 .hero__accent {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .hero__button {
   display: inline-block;
-  margin-top: 40px;
-  padding: 18px 56px;
-  border: 2px solid #1d1d1f;
-  border-radius: 40px;
-  font-size: 18px;
-  font-weight: 700;
+  box-sizing: border-box;
+  width: 247px;
+  margin-top: 48px;
+  padding: 16px 28px;
+  border: 1px solid #202027;
+  border-radius: 60px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.42;
+  text-align: center;
   color: #fff;
   text-decoration: none;
-  background-color: #1d1d1f;
+  background-color: #202027;
   transition: color 0.3s, background-color 0.3s;
 }
 
 .hero__button:hover,
 .hero__button:focus-visible {
-  color: #1d1d1f;
+  color: #202027;
   background-color: #fff;
 }
 
 /* about */
 .about {
-  padding: 120px;
+  padding: 120px 120px 160px;
   color: #fff;
-  background-color: #1d1d1f;
+  background: url("../images/about-star.svg") 893px 37px / 665px no-repeat, #202027;
 }
 
 .about__title {
   margin: 0;
-  font-size: 48px;
+  font-size: 64px;
   font-weight: 700;
   line-height: 1.2;
 }
 
 .about__text {
   margin: 24px 0 0;
-  font-size: 16px;
-  line-height: 1.4;
-  color: #d9d9d9;
+  font-size: 24px;
+  line-height: 32px;
 }
 
 .about__list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  margin: 60px 0 0;
+  grid-template-columns: repeat(3, 378px);
+  gap: 32px;
+  margin: 48px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -97,15 +103,15 @@ html {
   display: flex;
   flex-direction: column;
   width: 100%;
-  overflow: hidden;
-  border-radius: 24px;
-  color: #1d1d1f;
+  border-radius: 30px;
+  color: #202027;
   text-decoration: none;
   background-color: #fff;
+  box-shadow: 0 12.6px 42.3px -7.6px rgba(0, 0, 0, 0.13);
   transition: transform 0.3s;
 }
 
-/* scale stays inside the 30px gap, so neighbours are not overlapped */
+/* scale stays inside the 32px gap, so neighbours are not overlapped */
 .game-card:hover,
 .game-card:focus-visible {
   transform: scale(1.05);
@@ -114,25 +120,24 @@ html {
 .game-card__image {
   display: block;
   width: 100%;
-  height: 340px;
-  object-fit: cover;
-  background-color: #b48cf2;
+  height: 314px;
+  border-radius: 30px;
 }
 
 .game-card__number {
   align-self: flex-start;
-  margin: 24px 24px 0;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
+  margin: 32px 32px 0;
+  padding: 8px 16px 10px;
+  border-radius: 53px;
+  font-size: 16px;
   font-weight: 500;
-  color: #6b6b6b;
-  background-color: #f0f0f0;
+  line-height: 1.1;
+  background-color: #f7f7f7;
 }
 
 .game-card__title {
-  margin: 12px 24px 32px;
-  font-size: 24px;
+  margin: 16px 32px 36px;
+  font-size: 32px;
   font-weight: 700;
   line-height: 1.2;
 }
