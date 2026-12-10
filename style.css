@@ -41,14 +41,17 @@ html {
   font-weight: 600;
 }
 
-.hero__button {
-  display: inline-block;
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   box-sizing: border-box;
   width: 247px;
-  margin-top: 48px;
-  padding: 16px 28px;
+  height: 66px;
+  padding: 0 28px;
   border: 1px solid #202027;
   border-radius: 60px;
+  font-family: inherit;
   font-size: 24px;
   font-weight: 600;
   line-height: 1.42;
@@ -56,18 +59,23 @@ html {
   color: #fff;
   text-decoration: none;
   background-color: #202027;
+  cursor: pointer;
   transition: color 0.3s, background-color 0.3s;
 }
 
-.hero__button:hover,
-.hero__button:focus-visible {
+.button:hover,
+.button:focus-visible {
   color: #202027;
   background-color: #fff;
 }
 
+.hero__button {
+  margin-top: 48px;
+}
+
 /* about */
 .about {
-  padding: 120px 120px 160px;
+  padding: 120px 120px 50px;
   color: #fff;
   background: url("images/about-star.svg") 893px 37px / 665px no-repeat, #202027;
 }
@@ -139,6 +147,93 @@ html {
   font-size: 32px;
   font-weight: 700;
   line-height: 1.2;
+}
+
+/* mini-games */
+.mini-games {
+  padding: 46px 120px 144px;
+  color: #fff;
+  background:
+    url("images/mini-games-stars-top.svg") right 45px top 93px / 118px 108px no-repeat,
+    url("images/mini-games-stars-bottom.svg") right 52px bottom 45px / 139px 89px no-repeat,
+    #202027;
+}
+
+.mini-games__title {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.mini-games__list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 72px;
+}
+
+/* mini-game */
+.mini-game {
+  display: flex;
+  min-height: 500px;
+  overflow: hidden;
+  border-radius: 30px;
+  color: #202027;
+  background-color: #fff;
+  box-shadow: 0 20px 67px -12px rgba(0, 0, 0, 0.13);
+}
+
+.mini-game--reversed {
+  flex-direction: row-reverse;
+}
+
+.mini-game__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  width: 50%;
+  padding: 48px;
+}
+
+.mini-game__title {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.22;
+}
+
+.mini-game__text {
+  margin: 24px 0 0;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.mini-game__button {
+  margin-top: 36px;
+}
+
+.mini-game__image {
+  display: block;
+  width: 50%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* footer */
+.footer {
+  padding: 60px 120px;
+  background-color: #bcec30;
+}
+
+.footer__text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+  text-align: center;
+  color: #000;
 }
 
 /* tablet */

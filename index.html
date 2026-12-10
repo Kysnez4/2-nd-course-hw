@@ -17,7 +17,7 @@
         Тебе предстоит пройти несколько увлекательных игр. <br>
         Если готов, нажимай <b class="hero__accent">«Поехали!»</b> и <b class="hero__accent">приступай</b>
       </p>
-      <a class="hero__button" href="#about">Поехали!</a>
+      <a class="button hero__button" href="#about">Поехали!</a>
     </section>
 
     <section class="about" id="about">
@@ -72,7 +72,70 @@
         </li>
       </ul>
     </section>
+
+    <section class="mini-games" id="mini-games" aria-labelledby="mini-games-title">
+      <h2 class="mini-games__title" id="mini-games-title">Мини-игры</h2>
+      <div class="mini-games__list">
+        <article class="mini-games__item mini-game" id="guess-number">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Угадай число</h3>
+            <p class="mini-game__text">Попробуй угадать случайное число&nbsp;от&nbsp;1&nbsp;до&nbsp;100.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-1.png" width="600" height="500" alt="Обложка игры «Угадай число»">
+        </article>
+
+        <article class="mini-games__item mini-game mini-game--reversed" id="arithmetic">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Простая арифметика</h3>
+            <p class="mini-game__text">Попробуй решить простые арифметические задачи.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-2.png" width="600" height="500" alt="Обложка игры «Простая арифметика»">
+        </article>
+
+        <article class="mini-games__item mini-game" id="reverse-text">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Переверни текст</h3>
+            <p class="mini-game__text">Попробуй ввести текст, который будет&nbsp;перевернут.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-3.png" width="600" height="500" alt="Обложка игры «Переверни текст»">
+        </article>
+
+        <article class="mini-games__item mini-game mini-game--reversed" id="quiz">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Викторина</h3>
+            <p class="mini-game__text">Отвечай на вопросы викторины с&nbsp;вариантами ответов.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-5.png" width="600" height="500" alt="Обложка игры «Викторина»">
+        </article>
+
+        <article class="mini-games__item mini-game" id="rock-paper-scissors">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Камень, ножницы, бумага</h3>
+            <p class="mini-game__text">Сыграй в популярную игру против&nbsp;компьютера.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-4.png" width="600" height="500" alt="Обложка игры «Камень, ножницы, бумага»">
+        </article>
+
+        <article class="mini-games__item mini-game mini-game--reversed" id="random-colors">
+          <div class="mini-game__content">
+            <h3 class="mini-game__title">Генератор случайных цветов</h3>
+            <p class="mini-game__text">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
+            <button class="button mini-game__button" type="button">Играть!</button>
+          </div>
+          <img class="mini-game__image" src="images/game-6.png" width="600" height="500" alt="Обложка игры «Генератор случайных цветов»">
+        </article>
+      </div>
+    </section>
   </main>
-  <script src="hw-2.js"></script>
+
+  <footer class="footer">
+    <p class="footer__text">Все права защищены.</p>
+  </footer>
+  <script src="hw-3.js"></script>
 </body>
 </html>
