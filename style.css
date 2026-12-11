@@ -13,13 +13,13 @@ html {
 .hero {
   box-sizing: border-box;
   height: 800px;
-  padding: 186px 120px 0;
+  padding: 186px calc(50% - 600px) 0;
   background:
-    url("images/star-filled.svg") 63px 94px / 57px no-repeat,
-    url("images/star-outline.svg") 156px 69px / 35px no-repeat,
-    url("images/star-filled.svg") 948px 538px / 37px no-repeat,
-    url("images/star-outline.svg") 1013px 568px / 83px no-repeat,
-    url("images/hero-rays.svg") right top / 587px 798px no-repeat,
+    url("images/star-filled.svg") max(63px, calc(50% - 657px)) 94px / 57px no-repeat,
+    url("images/star-outline.svg") max(156px, calc(50% - 564px)) 69px / 35px no-repeat,
+    url("images/star-filled.svg") max(948px, calc(50% + 228px)) 538px / 37px no-repeat,
+    url("images/star-outline.svg") max(1013px, calc(50% + 293px)) 568px / 83px no-repeat,
+    url("images/hero-rays.svg") right max(0px, calc(50% - 720px)) top / 587px 798px no-repeat,
     #e1ff8f;
 }
 
@@ -75,9 +75,9 @@ html {
 
 /* about */
 .about {
-  padding: 120px 120px 50px;
+  padding: 120px calc(50% - 600px) 50px;
   color: #fff;
-  background: url("images/about-star.svg") 893px 37px / 665px no-repeat, #202027;
+  background: url("images/about-star.svg") max(893px, calc(50% + 173px)) 37px / 665px no-repeat, #202027;
 }
 
 .about__title {
@@ -151,11 +151,11 @@ html {
 
 /* mini-games */
 .mini-games {
-  padding: 46px 120px 144px;
+  padding: 46px calc(50% - 600px) 144px;
   color: #fff;
   background:
-    url("images/mini-games-stars-top.svg") right 45px top 93px / 118px 108px no-repeat,
-    url("images/mini-games-stars-bottom.svg") right 52px bottom 45px / 139px 89px no-repeat,
+    url("images/mini-games-stars-top.svg") right max(45px, calc(50% - 675px)) top 93px / 118px 108px no-repeat,
+    url("images/mini-games-stars-bottom.svg") right max(52px, calc(50% - 668px)) bottom 45px / 139px 89px no-repeat,
     #202027;
 }
 
@@ -223,7 +223,7 @@ html {
 
 /* footer */
 .footer {
-  padding: 60px 120px;
+  padding: 60px calc(50% - 600px);
   background-color: #bcec30;
 }
 
@@ -249,6 +249,27 @@ html {
 
   .about__list {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mini-games {
+    padding: 46px 40px 100px;
+  }
+
+  .mini-game__content {
+    padding: 32px;
+  }
+
+  .mini-game__title {
+    font-size: 32px;
+  }
+
+  .mini-game__text {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .footer {
+    padding: 60px 40px;
   }
 }
 
@@ -289,40 +310,58 @@ html {
   }
 
   .about {
+    display: none;
+  }
+
+  .mini-games {
     padding: 48px 16px;
     background: #202027;
   }
 
-  .about__title {
+  .mini-games__title {
     font-size: 40px;
   }
 
-  .about__text {
-    margin-top: 24px;
-    font-size: 16px;
-    line-height: 22px;
-  }
-
-  .about__text br {
-    display: none;
-  }
-
-  .about__list {
-    grid-template-columns: 1fr;
+  .mini-games__list {
     gap: 24px;
     margin-top: 48px;
   }
 
-  .game-card__image {
-    height: 284px;
+  .mini-game,
+  .mini-game--reversed {
+    flex-direction: column;
+    min-height: 0;
   }
 
-  .game-card__number {
-    margin: 24px 24px 0;
+  .mini-game__image {
+    order: -1;
+    width: 100%;
+    height: 285px;
   }
 
-  .game-card__title {
-    margin: 14px 24px 32px;
-    font-size: 24px;
+  .mini-game__content {
+    width: 100%;
+    padding: 29px 29px 32px;
+  }
+
+  .mini-game__title {
+    font-size: 32px;
+  }
+
+  .mini-game__text {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .mini-game__button {
+    width: 100%;
+    height: 55px;
+    margin-top: 32px;
+    font-size: 16px;
+  }
+
+  .footer {
+    padding: 40px 16px;
   }
 }
