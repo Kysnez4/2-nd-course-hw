@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Домашнее задание 9 — DOM</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      font-family: Arial, sans-serif;
+      color: #202027;
+      background-color: #f5f5f5;
+    }
+
+    .tasks {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .task {
+      margin-bottom: 24px;
+      padding: 24px;
+      border-radius: 16px;
+      background-color: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .task h2,
+    .task h1 {
+      margin-top: 0;
+    }
+
+    .task button {
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 20px;
+      color: #fff;
+      background-color: #202027;
+      cursor: pointer;
+    }
+
+    .description {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="tasks">
+    <section class="task" id="task-1">
+      <h2>Задание 1. Скрытие и показ текста</h2>
+      <h1 id="toggle-title">Этот заголовок можно скрыть</h1>
+      <button id="toggle-title-button" type="button">Скрыть</button>
+    </section>
+
+    <section class="task" id="task-2">
+      <h2>Задание 2. Изменение стиля элемента</h2>
+      <p id="color-text">Этот текст станет синим после нажатия на кнопку.</p>
+      <button id="change-color-button" type="button">Изменить цвет</button>
+    </section>
+
+    <section class="task" id="task-3">
+      <h2>Задание 3. Динамическое изменение текста</h2>
+      <h1 id="change-text-title">Исходный текст заголовка</h1>
+      <button id="change-text-button" type="button">Изменить текст</button>
+    </section>
+
+    <section class="task" id="task-4">
+      <h2>Задание 4. Поиск и изменение элементов по классу</h2>
+      <p class="description">Первый исходный текст</p>
+      <p class="description">Второй исходный текст</p>
+      <p>Этот текст без класса description не изменится</p>
+    </section>
+
+    <section class="task" id="task-5">
+      <h2>Задание 5. Работа с querySelectorAll</h2>
+      <p class="description">Первый абзац с классом description</p>
+      <p class="another-class">Абзац с другим классом</p>
+      <p class="description">Второй абзац с классом description</p>
+      <p>Абзац без дополнительного класса</p>
+    </section>
+
+    <section class="task" id="task-6">
+      <h2>Задание 6. Добавление нового элемента в DOM</h2>
+      <button id="add-element-button" type="button">Добавить элемент</button>
+    </section>
+
+    <section class="task" id="task-7">
+      <h2>Задание 7. Удаление элемента</h2>
+      <p class="description">Первый абзац с классом description</p>
+      <p>Обычный абзац</p>
+      <p class="description">Второй абзац с классом description</p>
+      <button id="remove-element-button" type="button">Удалить элемент</button>
+    </section>
+  </main>
+
+  <script src="hw-9.js"></script>
+</body>
+</html>
